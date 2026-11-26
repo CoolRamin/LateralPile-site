@@ -2961,3 +2961,15 @@ section {
   height: auto;
   filter: drop-shadow(0 18px 36px rgba(0, 0, 0, 0.45));
 }
+
+/* Four marks (2026-11-26): the three Windows programs and EstimateNexus, two by two, so each keeps a mark's size. */
+.hero__marks--four {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+  max-width: 420px;
+  margin-inline: auto;
+}
+
+.hero__marks--four img {
+  width: min(180px, 100%);
+}
