@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- The EstimateNexus mark (from www.estimatenexus.com's favicon.svg): an N drawn as two nodes joined by a path, on the
+       product's blue tile. Copied, not linked: the site's Content Security Policy loads images from itself only. -->
+  <defs>
+    <linearGradient id="enx-tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="0.55" stop-color="#1D4ED8"/>
+      <stop offset="1" stop-color="#156698"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="7" fill="url(#enx-tile)"/>
+  <path d="M9 23V9l14 14V9" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="9" cy="9" r="3.2" fill="#fff"/>
+  <circle cx="23" cy="23" r="3.2" fill="#fff"/>
+</svg>

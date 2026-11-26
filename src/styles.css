@@ -2838,7 +2838,7 @@ section {
 
 .legal-list {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 16px;
   margin: 24px 0 0;
   padding: 0;
@@ -2869,6 +2869,70 @@ section {
 
   .product-card {
     padding: 22px;
+  }
+}
+
+/* EstimateNexus (2026-11-26): the firm's project controls and its companion app, a block of their own under the three
+   Windows programs, set apart by a soft band and a hairline. */
+.suite {
+  margin-top: 48px;
+  padding: 32px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--bg-alt);
+}
+
+.suite__intro .eyebrow {
+  margin-bottom: 6px;
+}
+
+.suite__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+}
+
+.suite__tagline {
+  margin: 4px 0 0;
+  color: var(--ink-soft);
+}
+
+.suite__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.suite__badge {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  color: var(--ink-soft);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  vertical-align: 2px;
+  white-space: nowrap;
+}
+
+.suite__badge--soon {
+  border-color: transparent;
+  background: #f59e0b;
+  color: #1f1300;
+}
+
+@media (max-width: 820px) {
+  .suite {
+    padding: 22px;
+  }
+
+  .suite__grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 

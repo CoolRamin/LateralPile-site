@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 456">
+  <!-- The EstimateNexus Field mark (the app's launcher icon, EstimateNexus.Field/Resources/AppIcon): an issued drawing sheet,
+       its corner folded, with an amber check, on the brand navy. -->
+  <defs>
+    <linearGradient id="enf-tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2C52B3"/>
+      <stop offset="1" stop-color="#1A3279"/>
+    </linearGradient>
+  </defs>
+  <rect width="456" height="456" rx="100" fill="url(#enf-tile)"/>
+  <path d="M150,90 H272 L334,152 V340 C334,353 323,364 310,364 H150 C137,364 126,353 126,340 V114 C126,101 137,90 150,90 Z" fill="#FFFFFF"/>
+  <path d="M272,90 V138 C272,146 278,152 286,152 H334 Z" fill="#C7D2F4"/>
+  <rect x="164" y="190" width="124" height="14" rx="7" fill="#1E3A8A"/>
+  <rect x="164" y="226" width="98" height="14" rx="7" fill="#94A6DC"/>
+  <rect x="164" y="262" width="74" height="14" rx="7" fill="#94A6DC"/>
+  <circle cx="322" cy="334" r="52" fill="#F59E0B" stroke="#1E3A8A" stroke-width="10"/>
+  <path d="M298,334 L315,351 L346,318" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
