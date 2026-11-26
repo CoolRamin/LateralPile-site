@@ -10,7 +10,7 @@ to each product's own website:
 | PileTrix Studio, lateral and axial analysis of piles and drilled shafts | https://www.piletrix.com | [CoolRamin/PileAxis-site](https://github.com/CoolRamin/PileAxis-site) |
 | StruTrix Studio, 3D frame analysis and steel design | https://www.strutrix.com | [CoolRamin/Strutrix-site](https://github.com/CoolRamin/Strutrix-site) |
 
-And, for running an engineering firm rather than for one engineering problem, **EstimateNexus** (https://www.estimatenexus.com):
+And, for running a multi-discipline engineering firm rather than for one engineering problem, **EstimateNexus** (https://www.estimatenexus.com):
 project controls in the browser, in public preview, with its companion app for contractors, **EstimateNexus Field**, coming to
 Google Play. The page gives them a block of their own under the three programs (`#estimatenexus`); their privacy policy and
 terms are EstimateNexus's own, linked in the legal list. Its marks in `src/images/` are copies of the product's own.
