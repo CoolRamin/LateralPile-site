@@ -30,9 +30,10 @@ Website code only, nothing from the programs. A static site with no build step:
   StruTrix Studio sites so the four read as one family, with a short "RamisoftSolutions additions" block at the end of the
   stylesheet. A change to the shared part belongs in all four repositories.
 - `src/images/`: the company mark and the three product marks (the product marks are copies of each product site's own).
-  `ramisoftsolutions-logo.png` (702 × 160, transparent) is the company's logo for FastSpring's customer emails and invoices,
-  which load it from this address; it is a PNG because email clients do not show SVG. Keep it at this path: sent emails
-  point to it. The company mark (since 2026-12-13): a 2 × 2 × 2 block of the products' lavender and teal cubes with its
+  `ramisoftsolutions-logo.png` (702 × 160, transparent, navy and teal lettering) is the company's logo on a light ground,
+  uploaded to FastSpring for its invoices; `ramisoftsolutions-logo-on-dark.png` (the same with white and light teal
+  lettering) is the one FastSpring's customer emails load from this address, their header being dark grey. PNGs, because
+  email clients do not show SVG. Keep both at these paths: sent emails point to them. The company mark (since 2026-12-13): a 2 × 2 × 2 block of the products' lavender and teal cubes with its
   front top cube taken out, on the family's dark plate and ground grid; `ramisoft-mark.svg` (header and footer) and
   `favicon.svg` (the same without the grid, for the browser tab) are it, and the logo's mark is the same drawing.
 - `src/staticwebapp.config.json`: the strict Content Security Policy (no inline styles or scripts), the 404 page and the
