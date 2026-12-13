@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <defs>
-    <linearGradient id="bmGrad" x1="0" y1="0" x2="32" y2="32">
-      <stop offset="0" stop-color="#2dd4bf" />
-      <stop offset="1" stop-color="#0f766e" />
-    </linearGradient>
-  </defs>
-  <rect width="32" height="32" rx="9" fill="url(#bmGrad)" />
-  <rect x="14" y="5" width="4" height="21" rx="2" fill="#ffffff" />
-  <rect x="6" y="20" width="20" height="2" rx="1" fill="#ffffff" opacity="0.55" />
-  <rect x="6" y="24" width="20" height="2" rx="1" fill="#ffffff" opacity="0.35" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="RamisoftSolutions"><title>RamisoftSolutions</title><defs><linearGradient id="plate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A1E36"/><stop offset="1" stop-color="#07080F"/></linearGradient><clipPath id="plateClip"><rect width="256" height="256" rx="52" ry="52"/></clipPath></defs><rect width="256" height="256" rx="52" ry="52" fill="url(#plate)"/><path d="M90.76,149.5 L128,171 L128,128 L90.76,106.5 Z" fill="#B8A9F6"/><path d="M165.24,149.5 L128,171 L128,128 L165.24,106.5 Z" fill="#8F7EE6"/><path d="M128,85 L165.24,106.5 L128,128 L90.76,106.5 Z" fill="#E4DAFF"/><path d="M90.76,99.5 L128,121 L128,78 L90.76,56.5 Z" fill="#6CCBC5"/><path d="M165.24,99.5 L128,121 L128,78 L165.24,56.5 Z" fill="#3B9F9A"/><path d="M128,35 L165.24,56.5 L128,78 L90.76,56.5 Z" fill="#AFEDE9"/><path d="M47.46,174.5 L84.7,196 L84.7,153 L47.46,131.5 Z" fill="#B8A9F6"/><path d="M121.94,174.5 L84.7,196 L84.7,153 L121.94,131.5 Z" fill="#8F7EE6"/><path d="M84.7,110 L121.94,131.5 L84.7,153 L47.46,131.5 Z" fill="#E4DAFF"/><path d="M134.06,174.5 L171.3,196 L171.3,153 L134.06,131.5 Z" fill="#B8A9F6"/><path d="M208.54,174.5 L171.3,196 L171.3,153 L208.54,131.5 Z" fill="#8F7EE6"/><path d="M171.3,110 L208.54,131.5 L171.3,153 L134.06,131.5 Z" fill="#E4DAFF"/><path d="M90.76,199.5 L128,221 L128,178 L90.76,156.5 Z" fill="#B8A9F6"/><path d="M165.24,199.5 L128,221 L128,178 L165.24,156.5 Z" fill="#8F7EE6"/><path d="M128,135 L165.24,156.5 L128,178 L90.76,156.5 Z" fill="#E4DAFF"/><path d="M47.46,124.5 L84.7,146 L84.7,103 L47.46,81.5 Z" fill="#6CCBC5"/><path d="M121.94,124.5 L84.7,146 L84.7,103 L121.94,81.5 Z" fill="#3B9F9A"/><path d="M84.7,60 L121.94,81.5 L84.7,103 L47.46,81.5 Z" fill="#AFEDE9"/><path d="M134.06,124.5 L171.3,146 L171.3,103 L134.06,81.5 Z" fill="#6CCBC5"/><path d="M208.54,124.5 L171.3,146 L171.3,103 L208.54,81.5 Z" fill="#3B9F9A"/><path d="M171.3,60 L208.54,81.5 L171.3,103 L134.06,81.5 Z" fill="#AFEDE9"/></svg>
